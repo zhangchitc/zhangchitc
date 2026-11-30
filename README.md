@@ -9,7 +9,7 @@ Before this I spent more than a decade building consumer products at Facebook an
 #### Latest posts
 
 <!-- BLOG-POST-LIST:START -->
-- [How DeepSeek's Multi-Head Latent Attention Works](https://zhangchitc.github.io/posts/multi-head-latent-attention/)
+- [How DeepSeek&#39;s Multi-Head Latent Attention Works](https://zhangchitc.github.io/posts/multi-head-latent-attention/)
 - [How Continuous Batching Enables High-Concurrency LLM Inference](https://zhangchitc.github.io/posts/continuous-batching/)
 - [RadixAttention: How SGLang Reuses the KV Cache Across Requests](https://zhangchitc.github.io/posts/radix-attention/)
 - [How RoPE Improves on Sinusoidal Positional Encoding](https://zhangchitc.github.io/posts/rope/)
